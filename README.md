@@ -17,9 +17,10 @@ certification-grade work requires the official publication from SIS
 
 ## The standards
 
-Access is per standard, per person, via the [ISO Standards
+Access is per standard, per seat, via the [ISO Standards
 add-on](https://ansvar.eu/standards) — purchasable on any plan, including
-Free:
+Free. A seat's holder is a named individual or a machine identity (service
+credential) you operate — the agent itself can hold the seat:
 
 | SIS product designation | Subject |
 |---|---|
@@ -54,17 +55,19 @@ lanes are never blended.
   agent quotes verbatim, labels its own analysis as analysis, and keeps
   limited excerpts inside your internal work products — served content is
   not for re-serving to third parties or to colleagues without their own
-  subscription, and access credentials are personal (no sharing or
-  pooling). Outputs are decision support, not legal or professional
-  advice.
+  subscription, and credentials belong to one seat holder — a named
+  individual or one machine identity — with no sharing or pooling across
+  people or systems. Outputs are decision support, not legal or
+  professional advice.
 
 ## Requirements
 
 - The **Ansvar Gateway** MCP connector: `https://gateway.ansvar.eu/mcp`
   (OAuth 2.1 with Dynamic Client Registration). Free account signup at
-  [ansvar.eu](https://ansvar.eu). Any MCP-capable agent client can
-  connect; skill and MCP support vary by client and client plan — setup
-  guides at [ansvar.eu/docs/quickstart](https://ansvar.eu/docs/quickstart).
+  [ansvar.eu](https://ansvar.eu). Any agent client that supports remote
+  MCP servers over HTTP with OAuth can connect; skill and MCP support vary
+  by client and client plan — setup guides at
+  [ansvar.eu/docs/quickstart](https://ansvar.eu/docs/quickstart).
 - The **ISO Standards add-on** for each standard you need licensed clause
   text from: [ansvar.eu/standards](https://ansvar.eu/standards).
 
@@ -74,7 +77,7 @@ need. Installing the skill file alone makes nothing capable by itself.
 
 ## Installation
 
-**Claude (claude.ai):** upload the skill in Settings under Skills — Claude
+**Claude (claude.ai):** upload the skill under Customize → Skills — Claude
 expects a ZIP whose top-level folder matches the skill name
 (`iso-standards-expert/` containing `SKILL.md`); zip this repository's
 files accordingly. Then add the Ansvar Gateway connector under
@@ -86,10 +89,12 @@ documentation if the menu placement differs.
 and add the gateway as an MCP server.
 
 **Other agents (ChatGPT, Copilot, Gemini):** where the client supports
-custom instructions or projects, attach SKILL.md as standing instructions
-with the gateway connected as an MCP tool source. MCP and instruction
-support vary by client and plan (some restrict MCP connectors to specific
-modes or admin-enabled workspaces) — per-client setup guides:
+project files or knowledge uploads, add SKILL.md as a project file with a
+short instruction to follow it (client instruction fields are usually too
+small to hold the full text), and connect the gateway as an MCP tool
+source. MCP and instruction support vary by client and plan (some restrict
+MCP connectors to specific modes or admin-enabled workspaces) — per-client
+setup guides:
 [ansvar.eu/docs/quickstart](https://ansvar.eu/docs/quickstart).
 
 ## Usage

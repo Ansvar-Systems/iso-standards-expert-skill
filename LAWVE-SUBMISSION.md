@@ -4,29 +4,27 @@ Everything needed to fill the form at **lawve.ai/new/skill** (sign in with
 the account that owns the `@ansvar-ai` connector listing). Prepared
 2026-07-30.
 
-**HOLD — submit only when EVERY launch prerequisite from the GTM plan §5
-has a linked evidence record or an explicitly recorded omission:**
+**HOLD — submit only when every row below is CLOSED with evidence.**
+Status as of 2026-07-30 evening (GTM plan §5 is the source list;
+decisions/evidence live in Ansvar-Architecture-Documentation):
 
-1. SIS corpus rebuild + re-pin + live pinpoint probe + attribution-gate
-   verdict (existing WQ item) and the ceiling-denominator re-pin.
-2. Stripe money-matrix UAT residual (existing WQ item) or recorded
-   founder acceptance of the exact untested legs.
-3. Terms-vs-SIS-§3.2 legal reconciliation recorded (also gates the
-   repo's public flip).
-4. Gate-message and ceiling-refusal rendering verified in real clients
-   (claude.ai, Claude Code, Copilot).
-5. Free-signup admission checked for skill-driven individuals.
-6. SIS UAT timer green on the day of submission.
-7. §3.4 on this channel: verified that the RENDERED listing shows the
-   SIS logo AND exact designations (see Upload row), or written SIS
-   approval for designation-only copy (decision D5), or drop this
-   channel.
+| # | Prerequisite | Status | Evidence |
+|---|---|---|---|
+| 1 | SIS corpus rebuild + re-pin + live pinpoint probe + attribution-gate verdict (+ ceiling-denominator re-pin) | **OPEN** — rides the next release wave | WQ item `sis-standards-source-url-pinpoint-code-shipped-both-halves` |
+| 2 | Stripe money-matrix UAT (annual, multi-item removal, duplicate-sub, refund, dispute) | **CLOSED** | ansvar-ai PR #607, five legs green vs the prod webhook; live endpoint event-selection verified; evidence `~/ansvar-artifacts/sis-residual-uat-2026-07-30/` |
+| 3 | Terms-vs-SIS-§3.2 reconciliation | **CLOSED** — recorded founder reading | `docs/decisions/2026-07-30-iso-skill-launch-gates-decisions.json` (addendum); ADR-077 §6 carries the pointer. The repo public flip this once gated has happened. |
+| 4 | Gate-message + ceiling-refusal rendering in real clients (claude.ai, Claude Code, Copilot) | **OPEN** | — |
+| 5 | Free-signup admission check for skill-driven individuals | **OPEN** | — |
+| 6 | Workflow-engine proof | **CLOSED as omission** — the skill deliberately makes no workflow-engine claim (GTM §2); nothing to prove | skill v1.1 Codex disposition P1-8 |
+| 7 | Machine-seat story in listing copy | **CLOSED as omission** — the listing copy carries no org/machine-seat claims; that beat waits for standard-seats arming (Terms already amended per-seat) | WQ `standard-seats-arming-checklist` |
+| 8 | SIS UAT timer green on the day of submission | **OPEN** — check day-of | OC feed `sis-uat-heartbeat` |
+| 9 | §3.4 on this channel: rendered listing shows the SIS logo AND exact designations, or written SIS approval for designation-only copy (decision D5), or drop the channel | **OPEN** — the D5 ask to SIS is with the founder | — |
 
 ## Form values
 
 | Field | Value |
 |---|---|
-| **Upload** | This repository's files: `SKILL.md`, `README.md`, `LICENSE` (the README renders as the listing body — it carries the SIS logo image and the exact product designations, satisfying licence §3.4 on this channel if the image renders; if Lawve strips images, the listing needs the D5 SIS confirmation first) |
+| **Upload** | This repository's files: `SKILL.md`, `README.md`, `LICENSE` (the README renders as the listing body — it carries the SIS logo image and the exact product designations, satisfying licence §3.4 on this channel if the image renders; verify the RENDERED listing per hold row 9, and if Lawve strips images the listing needs the D5 SIS confirmation first) |
 | **Skill name** | `iso-standards-expert` |
 | **Description** | See below |
 | **Category** | Compliance |
