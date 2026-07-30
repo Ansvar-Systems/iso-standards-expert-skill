@@ -10,13 +10,13 @@ decisions/evidence live in Ansvar-Architecture-Documentation):
 
 | # | Prerequisite | Status | Evidence |
 |---|---|---|---|
-| 1 | SIS corpus rebuild + re-pin + live pinpoint probe + attribution-gate verdict (+ ceiling-denominator re-pin) | **OPEN** — rides the next release wave | WQ item `sis-standards-source-url-pinpoint-code-shipped-both-halves` |
-| 2 | Stripe money-matrix UAT (annual, multi-item removal, duplicate-sub, refund, dispute) | **CLOSED** | ansvar-ai PR #607, five legs green vs the prod webhook; live endpoint event-selection verified; evidence `~/ansvar-artifacts/sis-residual-uat-2026-07-30/` |
-| 3 | Terms-vs-SIS-§3.2 reconciliation | **CLOSED** — recorded founder reading | `docs/decisions/2026-07-30-iso-skill-launch-gates-decisions.json` (addendum); ADR-077 §6 carries the pointer. The repo public flip this once gated has happened. |
+| 1 | SIS corpus rebuild + re-pin + live pinpoint probe + attribution-gate verdict (+ ceiling-denominator re-pin) | **OPEN** — rides the next release wave | WQ [`sis-standards-source-url-pinpoint-code-shipped-both-halves`](https://github.com/Ansvar-Systems/Ansvar-Architecture-Documentation/blob/main/backstage/ingest/curated-work-items/sis-standards-source-url-pinpoint-code-shipped-both-halves.json) |
+| 2 | Stripe money-matrix UAT (annual, multi-item removal, duplicate-sub, refund, dispute) | **CLOSED** | [ansvar-ai#607](https://github.com/Ansvar-Systems/ansvar-ai/pull/607) — five legs green vs the prod webhook; live endpoint event-selection verified; evidence `~/ansvar-artifacts/sis-residual-uat-2026-07-30/` |
+| 3 | Terms-vs-SIS-§3.2 reconciliation | **CLOSED** — recorded founder reading | [decision record](https://github.com/Ansvar-Systems/Ansvar-Architecture-Documentation/blob/main/docs/decisions/2026-07-30-iso-skill-launch-gates-decisions.json) (addendum); ADR-077 §6 carries the pointer. The repo public flip this once gated has happened. |
 | 4 | Gate-message + ceiling-refusal rendering in real clients (claude.ai, Claude Code, Copilot) | **OPEN** | — |
 | 5 | Free-signup admission check for skill-driven individuals | **OPEN** | — |
-| 6 | Workflow-engine proof | **CLOSED as omission** — the skill deliberately makes no workflow-engine claim (GTM §2); nothing to prove | skill v1.1 Codex disposition P1-8 |
-| 7 | Machine-seat story in listing copy | **CLOSED as omission** — the listing copy carries no org/machine-seat claims; that beat waits for standard-seats arming (Terms already amended per-seat) | WQ `standard-seats-arming-checklist` |
+| 6 | Workflow-engine proof | **CLOSED as omission** — the skill deliberately makes no workflow-engine claim (GTM §2); nothing to prove | [skill PR #1](https://github.com/Ansvar-Systems/iso-standards-expert-skill/pull/1) (disposition P1-8) |
+| 7 | Machine-seat claims scoped to served reality | **CLOSED as scoped** — the copy states only the ratified Terms seat model (individual or machine-identity holder) and says self-serve assignment is NOT yet live (sales-led today); the self-serve beat waits for arming | [Terms §4](https://github.com/Ansvar-Systems/Ansvar-Architecture-Documentation/blob/main/docs/legal-pages/standards-addon-terms.md) · WQ `standard-seats-arming-checklist` |
 | 8 | SIS UAT timer green on the day of submission | **OPEN** — check day-of | OC feed `sis-uat-heartbeat` |
 | 9 | §3.4 on this channel: rendered listing shows the SIS logo AND exact designations, or written SIS approval for designation-only copy (decision D5), or drop the channel | **OPEN** — the D5 ask to SIS is with the founder | — |
 

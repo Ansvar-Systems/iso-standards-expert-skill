@@ -20,7 +20,8 @@ certification-grade work requires the official publication from SIS
 Access is per standard, per seat, via the [ISO Standards
 add-on](https://ansvar.eu/standards) — purchasable on any plan, including
 Free. A seat's holder is a named individual or a machine identity (service
-credential) you operate — the agent itself can hold the seat:
+credential) operated by your organisation — machine-held seats are set up
+sales-led today (talk to us); self-serve assignment is not yet live:
 
 | SIS product designation | Subject |
 |---|---|
@@ -44,7 +45,7 @@ lanes are never blended.
   when nothing matched, and to refuse rather than improvise.
 - **The licence is part of the product, stated honestly.** The service
   enforces per-standard coverage ceilings within a rolling window — per
-  person and per customer account (colleagues' usage draws on shared
+  seat holder and per customer account (colleagues' usage draws on shared
   capacity) — so you fetch the clauses your question needs, never the
   whole standard, and even a legitimate question can leave scope
   unevaluated. When a fetch is withheld, the agent reports an
