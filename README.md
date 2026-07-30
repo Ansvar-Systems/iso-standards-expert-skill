@@ -42,22 +42,29 @@ lanes are never blended.
   clause text fetched in the conversation, to report the searches it ran
   when nothing matched, and to refuse rather than improvise.
 - **The licence is part of the product, stated honestly.** The service
-  enforces a per-standard coverage ceiling (you can fetch what your
-  question needs, not the whole standard). When a fetch is withheld, the
-  agent reports an unevaluated-scope list instead of papering over the
-  gap — and a refusal is never treated as "the standard is silent".
+  enforces per-standard coverage ceilings within a rolling window — per
+  person and per customer account (colleagues' usage draws on shared
+  capacity) — so you fetch the clauses your question needs, never the
+  whole standard, and even a legitimate question can leave scope
+  unevaluated. When a fetch is withheld, the agent reports an
+  unevaluated-scope list instead of papering over the gap — and a refusal
+  is never treated as "the standard is silent".
 - **Attribution rides every excerpt.** Each reproduced clause carries the
   copyright notice required by the SIS licence, plus a source URL. The
   agent quotes verbatim, labels its own analysis as analysis, and keeps
-  excerpts inside your internal work products.
+  limited excerpts inside your internal work products — served content is
+  not for re-serving to third parties or to colleagues without their own
+  subscription, and access credentials are personal (no sharing or
+  pooling). Outputs are decision support, not legal or professional
+  advice.
 
 ## Requirements
 
 - The **Ansvar Gateway** MCP connector: `https://gateway.ansvar.eu/mcp`
   (OAuth 2.1 with Dynamic Client Registration). Free account signup at
-  [ansvar.eu](https://ansvar.eu). Works in Claude, ChatGPT, Microsoft
-  Copilot, and any MCP-capable agent; setup guides at
-  [ansvar.eu/docs/quickstart](https://ansvar.eu/docs/quickstart).
+  [ansvar.eu](https://ansvar.eu). Any MCP-capable agent client can
+  connect; skill and MCP support vary by client and client plan — setup
+  guides at [ansvar.eu/docs/quickstart](https://ansvar.eu/docs/quickstart).
 - The **ISO Standards add-on** for each standard you need licensed clause
   text from: [ansvar.eu/standards](https://ansvar.eu/standards).
 
@@ -67,16 +74,23 @@ need. Installing the skill file alone makes nothing capable by itself.
 
 ## Installation
 
-**Claude (claude.ai):** Settings → Capabilities → Skills → upload this
-folder (SKILL.md). Then add the Ansvar Gateway connector under Settings →
-Connectors with the endpoint above.
+**Claude (claude.ai):** upload the skill in Settings under Skills — Claude
+expects a ZIP whose top-level folder matches the skill name
+(`iso-standards-expert/` containing `SKILL.md`); zip this repository's
+files accordingly. Then add the Ansvar Gateway connector under
+Connectors with the endpoint above. Skill availability depends on your
+Claude plan and admin settings — follow Claude's current Skills
+documentation if the menu placement differs.
 
 **Claude Code:** place the folder under `.claude/skills/` in your project,
 and add the gateway as an MCP server.
 
-**Other agents (ChatGPT, Copilot, Gemini):** attach SKILL.md as standing
-instructions for the conversation or project, with the gateway connected
-as an MCP tool source.
+**Other agents (ChatGPT, Copilot, Gemini):** where the client supports
+custom instructions or projects, attach SKILL.md as standing instructions
+with the gateway connected as an MCP tool source. MCP and instruction
+support vary by client and plan (some restrict MCP connectors to specific
+modes or admin-enabled workspaces) — per-client setup guides:
+[ansvar.eu/docs/quickstart](https://ansvar.eu/docs/quickstart).
 
 ## Usage
 
@@ -124,9 +138,9 @@ the standard says.
 
 ## Licensing
 
-Skill text: CC BY 4.0 (see LICENSE). The licence covers the skill text
-only and does not extend to SIS trademarks, logos, or product
-designations, or to ISO/IEC/SAE marks. Standard text fetched at runtime is
+Repository prose (SKILL.md and the accompanying documentation): CC BY 4.0
+(see LICENSE). The licence does not extend to SIS trademarks, logos, or
+product designations, or to ISO/IEC/SAE marks. Standard text fetched at runtime is
 reproduced under Ansvar Systems AB's licence agreement with SIS, which
 owns the copyright and sells the complete standards at
 https://www.sis.se — each served excerpt carries the required copyright
