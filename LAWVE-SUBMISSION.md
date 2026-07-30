@@ -16,8 +16,8 @@ decisions/evidence live in Ansvar-Architecture-Documentation):
 | 4 | Gate-message + ceiling-refusal rendering in real clients (claude.ai, Claude Code, Copilot) | **OPEN** | — |
 | 5 | Free-signup admission check for skill-driven individuals | **OPEN** | — |
 | 6 | Workflow-engine proof | **CLOSED as omission** — the skill deliberately makes no workflow-engine claim (GTM §2); nothing to prove | [skill PR #1](https://github.com/Ansvar-Systems/iso-standards-expert-skill/pull/1) (disposition P1-8) |
-| 7 | Machine-seat claims scoped to served reality | **CLOSED as scoped** — the copy states only the ratified Terms seat model (individual or machine-identity holder) and says self-serve assignment is NOT yet live (sales-led today); the self-serve beat waits for arming | [Terms §4](https://github.com/Ansvar-Systems/Ansvar-Architecture-Documentation/blob/main/docs/legal-pages/standards-addon-terms.md) · WQ `standard-seats-arming-checklist` |
-| 8 | SIS UAT timer green on the day of submission | **OPEN** — check day-of | OC feed `sis-uat-heartbeat` |
+| 7 | Machine-seat claims scoped to served reality | **CLOSED as scoped** — the copy states only the ratified Terms seat model (individual or machine-identity holder) and says self-serve assignment is NOT yet live (sales-led today); the self-serve beat waits for arming | [Terms §4](https://github.com/Ansvar-Systems/Ansvar-Architecture-Documentation/blob/main/docs/legal-pages/standards-addon-terms.md) · WQ [`standard-seats-arming-checklist`](https://github.com/Ansvar-Systems/Ansvar-Architecture-Documentation/blob/main/backstage/ingest/curated-work-items/standard-seats-arming-checklist.json) |
+| 8 | SIS UAT timer green on the day of submission | **OPEN** — check day-of | OC feed [`sis-uat-heartbeat`](https://github.com/Ansvar-Systems/ansvar-ai/blob/main/e2e/scripts/run-sis-uat.sh) (Console: Freshness → sis-uat) |
 | 9 | §3.4 on this channel: rendered listing shows the SIS logo AND exact designations, or written SIS approval for designation-only copy (decision D5), or drop the channel | **OPEN** — the D5 ask to SIS is with the founder | — |
 
 ## Form values
