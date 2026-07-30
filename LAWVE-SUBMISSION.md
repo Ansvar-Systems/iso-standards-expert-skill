@@ -2,11 +2,25 @@
 
 Everything needed to fill the form at **lawve.ai/new/skill** (sign in with
 the account that owns the `@ansvar-ai` connector listing). Prepared
-2026-07-30. HOLD until the launch prerequisites in the Work Queue item are
-green (SIS corpus re-pin + pinpoint probe, Stripe money-matrix UAT or
-recorded founder acceptance, Terms-vs-§3.2 reconciliation, and the D5
-SIS confirmation for designation-only listing copy if Lawve cannot carry
-the SIS logo).
+2026-07-30.
+
+**HOLD — submit only when EVERY launch prerequisite from the GTM plan §5
+has a linked evidence record or an explicitly recorded omission:**
+
+1. SIS corpus rebuild + re-pin + live pinpoint probe + attribution-gate
+   verdict (existing WQ item) and the ceiling-denominator re-pin.
+2. Stripe money-matrix UAT residual (existing WQ item) or recorded
+   founder acceptance of the exact untested legs.
+3. Terms-vs-SIS-§3.2 legal reconciliation recorded (also gates the
+   repo's public flip).
+4. Gate-message and ceiling-refusal rendering verified in real clients
+   (claude.ai, Claude Code, Copilot).
+5. Free-signup admission checked for skill-driven individuals.
+6. SIS UAT timer green on the day of submission.
+7. §3.4 on this channel: verified that the RENDERED listing shows the
+   SIS logo AND exact designations (see Upload row), or written SIS
+   approval for designation-only copy (decision D5), or drop this
+   channel.
 
 ## Form values
 
@@ -23,12 +37,14 @@ the SIS logo).
 
 ## Description (paste)
 
-> Cited clause-level support on ISO/IEC 27001, 27002, 27005, 42001 and
-> ISO/SAE 21434: ISMS requirements, control guidance, risk-management
-> steps, AI-management-system requirements, automotive-cybersecurity work
-> products — licensed standard text fetched live through the Ansvar
-> Gateway MCP connector (ISO Standards add-on, per standard, works from
-> the free plan) and quoted verbatim with the standards body's
+> Cited clause-level support on SS-EN ISO/IEC 27001:2023, SS-EN ISO/IEC
+> 27002:2022, SS-EN ISO/IEC 27005:2024, SS-EN ISO/IEC 42001:2026 and
+> SS-ISO/SAE 21434:2021: ISMS requirements, control guidance,
+> risk-management steps, AI-management-system requirements,
+> automotive-cybersecurity work products — standard text reproduced under
+> licence from SIS (Swedish Institute for Standards), fetched live
+> through the Ansvar Gateway MCP connector (ISO Standards add-on, per
+> standard, works from the free plan) and quoted verbatim with SIS's
 > attribution on every excerpt. Only selected parts of the standards are
 > displayed, never the complete standard; certification-grade work
 > requires the official publication from SIS (www.sis.se). Accounts
